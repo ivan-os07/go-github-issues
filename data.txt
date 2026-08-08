@@ -1,0 +1,5 @@
+1
+ivan-os07
+fastapi_school
+My new test for create issue
+This text for examle only
