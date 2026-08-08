@@ -77,7 +77,7 @@ func main() {
 			log.Fatal(err)
 		}
 
-		fmt.Printf("✅ Sucsess got Issue #%d!\n", result.Number)
+		fmt.Printf("✅ Success got Issue #%d!\n", result.Number)
 		fmt.Printf("URL: %s\n", result.HTMLURL)
 		fmt.Printf("Title: %s\n", result.Title)
 
@@ -112,7 +112,7 @@ func main() {
 			log.Fatal(err)
 		}
 
-		fmt.Printf("✅ Sucsess created Issue #%d!\n", result.Number)
+		fmt.Printf("✅ Success created Issue #%d!\n", result.Number)
 		fmt.Printf("URL: %s\n", result.HTMLURL)
 		fmt.Printf("Title: %s\n", result.Title)
 
@@ -134,7 +134,7 @@ func main() {
 			log.Fatal(err)
 		}
 
-		fmt.Printf("✅ Sucsess closed Issue #%d!\n", result.Number)
+		fmt.Printf("✅ Success closed Issue #%d!\n", result.Number)
 		fmt.Printf("URL: %s\n", result.HTMLURL)
 		fmt.Printf("Title: %s\n", result.Title)
 

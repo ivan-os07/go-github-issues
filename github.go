@@ -4,7 +4,6 @@ import (
 	"bytes"
 	"encoding/json"
 	"fmt"
-	"log"
 	"net/http"
 	"net/url"
 	"os"
@@ -116,7 +115,7 @@ func PostIssue(owner, repo string, payload IssueRequest) (*Issue, error) {
 
 	data, err := json.Marshal(payload)
 	if err != nil {
-		log.Fatalf("Failed marshaling JSON: %s", err)
+		return nil, fmt.Errorf("failed marshaling: %s", err)
 	}
 
 	url := fmt.Sprintf("%s/%s/%s/issues", IssueGetURL, owner, repo)
