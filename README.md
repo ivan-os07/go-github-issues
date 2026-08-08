@@ -22,3 +22,4 @@ Run the program with the command:
 `go run .`
 
 # Example
+![Скриншот программы](img/img1.png)
